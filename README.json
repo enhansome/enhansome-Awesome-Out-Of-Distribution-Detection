@@ -70,7 +70,7 @@
                 "open_issues": 7,
                 "owner": "facebookresearch",
                 "repo": "DomainBed",
-                "stars": 1630,
+                "stars": 1632,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:58:14.707Z"
@@ -91,7 +91,7 @@
                 "open_issues": 1,
                 "owner": "divelab",
                 "repo": "GOOD",
-                "stars": 212,
+                "stars": 213,
                 "topics": [
                   "deep-learning",
                   "distribution-shift",
@@ -342,7 +342,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:43:22.138Z",
+    "last_updated": "2026-12-02T14:26:35.055Z",
     "original_repository_info": {
       "archived": false,
       "description": "Out-of-distribution detection, robustness, and generalization resources. The repository contains a curated list of papers, tutorials, books, videos, articles and open-source libraries etc",

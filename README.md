@@ -134,7 +134,7 @@ Selected researchers with sustained contributions to OOD detection, open-world l
 
 [DomainBed](https://github.com/facebookresearch/DomainBed) ⚠️ Archived: standard evaluation suite for domain generalization and out-of-domain robustness
 
-[GOOD](https://github.com/divelab/GOOD) ⭐ 212 | 🐛 1 | 🌐 Python | 📅 2026-10-15: leading benchmark suite for graph out-of-distribution and graph domain generalization
+[GOOD](https://github.com/divelab/GOOD) ⭐ 213 | 🐛 1 | 🌐 Python | 📅 2026-10-15: leading benchmark suite for graph out-of-distribution and graph domain generalization
 
 [DrugOOD](https://drugood.github.io/): benchmark and platform for out-of-distribution generalization in AI-aided drug discovery
 
@@ -432,7 +432,7 @@ Selected researchers with sustained contributions to OOD detection, open-world l
 
 (ICML 2024) [Out-of-Distribution Detection via Deep Multi-Comprehension Ensemble](https://openreview.net/pdf?id=HusShERjlc) by Xu et al.
 
-(ICML 2024) [Bounded and Uniform Energy-based Out-of-distribution Detection for Graphs](https://openreview.net/pdf?id=mjh7AOWozN) [\[Code\]](https://github.com/ShenzhiYang2000/NODESAFE-Bounded-and-Uniform-Energy-based-Out-of-distribution-Detection-for-Graphs) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2024-10-10 by Yang et al.
+(ICML 2024) [Bounded and Uniform Energy-based Out-of-distribution Detection for Graphs](https://openreview.net/pdf?id=mjh7AOWozN) [\[Code\]](https://github.com/ShenzhiYang2000/NODESAFE-Bounded-and-Uniform-Energy-based-Out-of-distribution-Detection-for-Graphs) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2024-10-10 by Yang et al.
 
 (ICML 2024) [Fast Decision Boundary based Out-of-Distribution Detector](https://proceedings.mlr.press/v235/xiong24b.html) [\[Code\]](https://github.com/litianliu/fDBD-OOD) ⭐ 8 | 🐛 1 | 🌐 Python | 📅 2024-07-15 by Liu et al.
 
@@ -644,7 +644,7 @@ Selected researchers with sustained contributions to OOD detection, open-world l
 
 (NeurIPS 2022) [Out-of-Distribution Detection with An Adaptive Likelihood Ratio on Informative Hierarchical VAE](https://proceedings.neurips.cc/paper_files/paper/2022/file/3066f60a91d652f4dc690637ac3a2f8c-Paper-Conference.pdf) by Li et al.
 
-(NeurIPS 2022) [GOOD: A Graph Out-of-Distribution Benchmark](https://proceedings.neurips.cc/paper_files/paper/2022/file/0dc91de822b71c66a7f54fa121d8cbb9-Paper-Datasets_and_Benchmarks.pdf) [\[Code\]](https://github.com/divelab/GOOD) ⭐ 212 | 🐛 1 | 🌐 Python | 📅 2026-10-15 by Gui et al.
+(NeurIPS 2022) [GOOD: A Graph Out-of-Distribution Benchmark](https://proceedings.neurips.cc/paper_files/paper/2022/file/0dc91de822b71c66a7f54fa121d8cbb9-Paper-Datasets_and_Benchmarks.pdf) [\[Code\]](https://github.com/divelab/GOOD) ⭐ 213 | 🐛 1 | 🌐 Python | 📅 2026-10-15 by Gui et al.
 
 (NeurIPS 2022) ⭐⭐⭐⭐⭐ [Is Out-of-Distribution Detection Learnable?](https://proceedings.neurips.cc/paper_files/paper/2022/file/f0e91b1314fa5eabf1d7ef6d1561ecec-Paper-Conference.pdf) by Fang et al.
 
@@ -798,7 +798,7 @@ Selected researchers with sustained contributions to OOD detection, open-world l
 
 (ICLR 2018) [Do Deep Generative Models Know What They Don't Know?](https://arxiv.org/pdf/1810.09136.pdf) [\[Slides\]](https://fernandoperezc.github.io/Advanced-Topics-in-Machine-Learning-and-Data-Science/Jia.pdf) by Nalisnick et al.
 
-(ICLR 2018) ⭐⭐⭐⭐⭐ [(OE) Deep Anomaly Detection with Outlier Exposure](https://arxiv.org/pdf/1812.04606.pdf) [\[Code\]](https://github.com/hendrycks/outlier-exposure) ⭐ 573 | 🐛 5 | 🌐 Python | 📅 2021-10-09 by Hendrycks et al.
+(ICLR 2018) ⭐⭐⭐⭐⭐ [(OE) Deep Anomaly Detection with Outlier Exposure](https://arxiv.org/pdf/1812.04606.pdf) [\[Code\]](https://github.com/hendrycks/outlier-exposure) ⭐ 572 | 🐛 5 | 🌐 Python | 📅 2021-10-09 by Hendrycks et al.
 
 (ICLR 2018) ⭐⭐⭐⭐⭐ [(ODIN) Enhancing The Reliability of Out-of-distribution Image Detection in Neural Networks](https://arxiv.org/pdf/1706.02690.pdf) [\[Code\]](https://github.com/facebookresearch/odin) ⚠️ Archived by Liang et al.
 
@@ -1406,4 +1406,4 @@ Selected researchers with sustained contributions to OOD detection, open-world l
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
